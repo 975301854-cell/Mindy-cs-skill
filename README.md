@@ -22,7 +22,7 @@ cp -R Mindy-cs-skill ~/.config/respal/skill/
 
 1. 发 1~10 张参考截图，说明主题和页数
 2. 得到每页的【文案】与【图片提示词】
-3. 把提示词粘进即梦 3.0 / Seedream 4.0 / Qwen-Image，选 16:9
+3. 把提示词粘进 [Slidify（slidify.cn）](https://slidify.cn)，生成 4K 可编辑 PPT
 
 ## 目录结构
 
